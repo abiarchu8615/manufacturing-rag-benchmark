@@ -1,0 +1,482 @@
+[
+  {
+    "id": "T01",
+    "file": "T01.csv",
+    "sha256": "561c75ffcd863bdb294acc16ee308d2f8377a53675e85a834dec001c7f13deeb",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T01_experimental_dataset_and_metric_coverage.csv",
+    "role": "Workbook-reconciled stored values; Metric Coverage",
+    "kind": "csv"
+  },
+  {
+    "id": "T02A",
+    "file": "T02A.csv",
+    "sha256": "2086d70494b812125c1daa69aa986a2d51b6c6b48d59cf6f77ca4a50e2f22dad",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/assumptions/20261130_163822_168172/normality_summary.csv",
+    "role": "Workbook-reconciled stored values; Normality",
+    "kind": "csv"
+  },
+  {
+    "id": "T02B",
+    "file": "T02B.csv",
+    "sha256": "5c00cc1fde8fbb945f97702f19c3468be5d0b36aa9f969bce2bbcdd6dd23f71c",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T02B_variance_assumption_diagnostics.csv",
+    "role": "Workbook-reconciled stored values; Variance Assumptions",
+    "kind": "csv"
+  },
+  {
+    "id": "T03",
+    "file": "T03.csv",
+    "sha256": "796fa50687db174a680e24a009bc72e8f55576818e5af501137e2848dbf26778",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T03_exploratory_ordinary_and_welch_anova.csv",
+    "role": "Workbook-reconciled stored values; ANOVA Combined",
+    "kind": "csv"
+  },
+  {
+    "id": "T04",
+    "file": "T04.csv",
+    "sha256": "64a70a7fb4726243de670ecea1960fb63dd312abb1973c5f3f3d0b5ec2a1c706",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T04_exploratory_kruskal_wallis_results.csv",
+    "role": "Workbook-reconciled stored values; Kruskal Wallis",
+    "kind": "csv"
+  },
+  {
+    "id": "T05",
+    "file": "T05.csv",
+    "sha256": "e0c2b11fc7758c3be2248dad5a3ffb4a0e2e9cdbdb01f1a19b70c3f1708853da",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T05_matched_friedman_omnibus_results.csv",
+    "role": "Workbook-reconciled stored values; Friedman",
+    "kind": "csv"
+  },
+  {
+    "id": "T06",
+    "file": "T06.csv",
+    "sha256": "1a1ec52a68e9e8e75df8dd59d00148b4e96c5ec00371e55ef153b59ab1db0521",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T06_matched_cochran_q_results.csv",
+    "role": "Workbook-reconciled stored values; Cochran Q",
+    "kind": "csv"
+  },
+  {
+    "id": "T07",
+    "file": "T07.csv",
+    "sha256": "61391b7b1b4871490165edeaefecea3de02375c6fa167a2f2a1a5213e60ec6a3",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T07_greenhouse_geisser_repeated_measures_anova.csv",
+    "role": "Workbook-reconciled stored values; Repeated Measures",
+    "kind": "csv"
+  },
+  {
+    "id": "T08",
+    "file": "T08.csv",
+    "sha256": "94b3dd5c962e13fd5e5efe516cc9ec4be9734930a2c4b5ff114db7d86519f028",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T08_matched_post_hoc_significance_summary.csv",
+    "role": "Workbook-reconciled stored values; Post Hoc Summary",
+    "kind": "csv"
+  },
+  {
+    "id": "T09",
+    "file": "T09.csv",
+    "sha256": "83c41687d1072c59cbbe6f4fce55bed746e9d1ae39592d58921836a981c8329a",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T09_c02_matched_pairwise_comparisons.csv",
+    "role": "Workbook-reconciled stored values; C02 Comparisons",
+    "kind": "csv"
+  },
+  {
+    "id": "T10",
+    "file": "T10.csv",
+    "sha256": "ec45e95abe05d9ba857bfa13d1821e69932a2523be4d17aacc6b5c4adb9313f3",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T10_integrated_matched_omnibus_effect_sizes.csv",
+    "role": "Workbook-reconciled stored values; Omnibus Effect Sizes",
+    "kind": "csv"
+  },
+  {
+    "id": "T11",
+    "file": "T11.csv",
+    "sha256": "2419d6ddc59ad92cc792715af3e0990190354a6f1944e62523bad02b753468d2",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T11_c02_bootstrap_confidence_intervals.csv",
+    "role": "Workbook-reconciled stored values; Bootstrap CI",
+    "kind": "csv"
+  },
+  {
+    "id": "T12A",
+    "file": "T12A.csv",
+    "sha256": "9dcc47f3b5049e6c2a205beebeae310dfa5a872c7e5f62be5faf667102ec53de",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T12A_primary_factorial_regression_summary.csv",
+    "role": "Workbook-reconciled stored values; Factorial Summary",
+    "kind": "csv"
+  },
+  {
+    "id": "T12B",
+    "file": "T12B.csv",
+    "sha256": "044e2b0809d389a5816e9852d7066bed1443b61ec000830de74f42af5351417e",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T12B_significant_factorial_regression_terms.csv",
+    "role": "Workbook-reconciled stored values; Significant Factors",
+    "kind": "csv"
+  },
+  {
+    "id": "T13",
+    "file": "T13.csv",
+    "sha256": "43db70328a61a1583f120a6e49c5d71006f1d2f00605fe68d653345a8a1763d5",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T13_integrated_statistical_triangulation.csv",
+    "role": "Workbook-reconciled stored values; Triangulation",
+    "kind": "csv"
+  },
+  {
+    "id": "T14",
+    "file": "T14.csv",
+    "sha256": "c072cd9a010b30465bc0a13660dc43f1b7daa4d397cf4c2d8eda2229c1d6467d",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T14_weighted_rag_configuration_ranking.csv",
+    "role": "Workbook-reconciled stored values; Configuration Ranking",
+    "kind": "csv"
+  },
+  {
+    "id": "T15",
+    "file": "T15.csv",
+    "sha256": "e622ba69f3967f47c424f4462f97dc45ac106be73698bbc59fd94a46f9c9e0de",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T15_ranking_sensitivity_scenario_winners.csv",
+    "role": "Workbook-reconciled stored values; Scenario Winners",
+    "kind": "csv"
+  },
+  {
+    "id": "T16",
+    "file": "T16.csv",
+    "sha256": "8e1c9043a8916d7b9d82a4e5944b328ccc4737d34e2e4558613393df79f8b4f4",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T16_final_research_configuration_selection.csv",
+    "role": "Workbook-reconciled stored values; Final Selection",
+    "kind": "csv"
+  },
+  {
+    "id": "T17",
+    "file": "T17.csv",
+    "sha256": "5a61e8be9c843d8c56f40b3dc369e56edcd89c609359f973d06397d19aed675c",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/tables/publication/20261130_171248_206441/csv/T17_research_limitations_and_interpretation.csv",
+    "role": "Workbook-reconciled stored values; Research Limitations",
+    "kind": "csv"
+  },
+  {
+    "id": "D01",
+    "file": "D01.csv",
+    "sha256": "6523ae3c9797966fc80829e72b299291d06078e55d5bbbe9233b3f799e282127",
+    "source": "Stage8_Dashboard_Source(1).zip!streamlit_app/release/Manufacturing_RAG_Dashboard_v1.7_20261129_183859.zip!outputs/stage_7/chapter5_exports/ranking/configuration_weighted_ranking.csv",
+    "role": "Workbook-reconciled stored values; Research Design",
+    "kind": "csv"
+  },
+  {
+    "id": "D02",
+    "file": "D02.csv",
+    "sha256": "f8a304e5ac943a241cdafd4c5f880bac2ea7ea868dfe35ebb2431ac7c15a3cb6",
+    "source": "discussion.zip!discussion/chapter5_authoritative_recovery/Stage7S11D8AB_ORIGINAL_SOURCES_20261201_233959_3599852.zip!outputs/stage_7s/anova/20261130_164027_814503/one_way_anova_results.csv",
+    "role": "Workbook-reconciled stored values; Ordinary ANOVA",
+    "kind": "csv"
+  },
+  {
+    "id": "D03",
+    "file": "D03.csv",
+    "sha256": "76fba48ecccb51821c62118e257abd7fcdda2db50724b1ac117a402772d1ae71",
+    "source": "discussion.zip!discussion/chapter5_authoritative_recovery/Stage7S11D8AB_ORIGINAL_SOURCES_20261201_233959_3599852.zip!outputs/stage_7s/anova/20261130_164027_814503/welch_anova_results.csv",
+    "role": "Workbook-reconciled stored values; Welch ANOVA",
+    "kind": "csv"
+  },
+  {
+    "id": "D04",
+    "file": "D04.csv",
+    "sha256": "65ae0dffb220d08629e4d8be30b3038a70765bd652d351011a5f21e87d65f330",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/repeated_measures/20261130_165305_511236/sphericity_diagnostics.csv",
+    "role": "Workbook-reconciled stored values; Sphericity",
+    "kind": "csv"
+  },
+  {
+    "id": "D05",
+    "file": "D05.csv",
+    "sha256": "6e27c1e5233c0a4f0d40017696907bd86ea39a38d767d2d31db8c8473483a170",
+    "source": "discussion.zip!discussion/chapter5_authoritative_recovery/Stage7S11D8AB_ORIGINAL_SOURCES_20261201_233959_3599852.zip!outputs/stage_7s/post_hoc/20261130_165529_311341/matched_posthoc_all_comparisons.csv",
+    "role": "Workbook-reconciled stored values; All Pairwise Tests",
+    "kind": "csv"
+  },
+  {
+    "id": "D06",
+    "file": "D06.csv",
+    "sha256": "8c393863d934709b0c6666bd065542c26c94b853ed2e6cbf81660ddc50c09d95",
+    "source": "discussion.zip!discussion/c02_effect_discussion/20261201_205711_481464/verified_pairwise_effect_sizes.csv",
+    "role": "Workbook-reconciled stored values; Pairwise Effect Sizes",
+    "kind": "csv"
+  },
+  {
+    "id": "D07",
+    "file": "D07.csv",
+    "sha256": "a0b332a0430e6ad03b23a5507fe7e94888802dc03718d917ca37a1f71aaee67c",
+    "source": "discussion.zip!discussion/effect_evidence_recovery/20261201_200555_810909/c02_response_time_practical_differences.csv",
+    "role": "Workbook-reconciled stored values; Latency Tradeoff",
+    "kind": "csv"
+  },
+  {
+    "id": "D08",
+    "file": "D08.csv",
+    "sha256": "b09ed1c4688497656334847bbafe54464504a7baf1f985586a35543c7f8f2567",
+    "source": "discussion.zip!discussion/effect_evidence_recovery/20261201_200555_810909/c02_hallucination_proxy_risk_differences.csv",
+    "role": "Workbook-reconciled stored values; Hallucination Proxy",
+    "kind": "csv"
+  },
+  {
+    "id": "D09",
+    "file": "D09.csv",
+    "sha256": "4751338f96c603880064cf67f0a4feaa952714e1a1d430672212dd5a2aa0f7eb",
+    "source": "Stage8_Dashboard_Source(1).zip!streamlit_app/release/Manufacturing_RAG_Dashboard_v1.7_20261129_183859.zip!outputs/stage_7/chapter5_exports/ranking/configuration_weighted_contributions.csv",
+    "role": "Workbook-reconciled stored values; Ranking Contributions",
+    "kind": "csv"
+  },
+  {
+    "id": "D10",
+    "file": "D10.csv",
+    "sha256": "221168c2b9eb0aae4b67828bdf50e526052dd1803fcd48add4007927791a0305",
+    "source": "Stage8_Dashboard_Source(1).zip!streamlit_app/release/Manufacturing_RAG_Dashboard_v1.7_20261129_183859.zip!outputs/stage_7/chapter5_exports/ranking/ranking_sensitivity_weights.csv",
+    "role": "Workbook-reconciled stored values; Sensitivity Weights",
+    "kind": "csv"
+  },
+  {
+    "id": "D11",
+    "file": "D11.csv",
+    "sha256": "2c425de59a4ff5dbe54d264719eac99a6017cd3254f7dfaf88ab92971fb7ea30",
+    "source": "Stage8_Dashboard_Source(1).zip!streamlit_app/release/Manufacturing_RAG_Dashboard_v1.7_20261129_183859.zip!outputs/stage_7/chapter5_exports/tables/doe_main_effect_significance.csv",
+    "role": "Workbook-reconciled stored values; Main Factorial Effects",
+    "kind": "csv"
+  },
+  {
+    "id": "D12",
+    "file": "D12.csv",
+    "sha256": "6188b2652d3c648ab8b28f8b8c9aed93911e5d8d844c72125db133d287334a3d",
+    "source": "Stage8_Dashboard_Source(1).zip!streamlit_app/release/Manufacturing_RAG_Dashboard_v1.7_20261129_183859.zip!outputs/stage_7/chapter5_exports/tables/doe_interaction_significance.csv",
+    "role": "Workbook-reconciled stored values; Factorial Interactions",
+    "kind": "csv"
+  },
+  {
+    "id": "D13",
+    "file": "D13.csv",
+    "sha256": "6a4bca18b9859673b9ddad257f6b4575195eb4716cb57f49ece8e08957e8202a",
+    "source": "discussion.zip!discussion/triangulation_source_recovery/20261201_214111_156200/recovered_triangulation/final_selection/20261130_170939_822235/c02_scenario_ranking_evidence.csv",
+    "role": "Workbook-reconciled stored values; C02 Scenario Evidence",
+    "kind": "csv"
+  },
+  {
+    "id": "D14",
+    "file": "D14.csv",
+    "sha256": "bc1b091868248b7e04def0af916f6c9eece521f6298d1927b0f1bf2adf336010",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/final_acceptance/20261130_195155_7529984/final_visual_acceptance.csv",
+    "role": "Workbook-reconciled stored values; Figure Acceptance",
+    "kind": "csv"
+  },
+  {
+    "id": "D15",
+    "file": "D15.csv",
+    "sha256": "080e3284c9791ae54dfbfe25dc9aa1d2aec072f7d26bfaf0a8332f57d30bd68d",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/final_acceptance/20261130_195155_7529984/visual_acceptance_limitations.csv",
+    "role": "Workbook-reconciled stored values; Figure Limitations",
+    "kind": "csv"
+  },
+  {
+    "id": "D16",
+    "file": "D16.csv",
+    "sha256": "2c1d6b868879c50fc442b8c098435f3281c6ba1b671c5d122a0f9e95c95bf7be",
+    "source": "Stage8_Dashboard_Source(1).zip!streamlit_app/release/Manufacturing_RAG_Dashboard_v1.7_20261129_183859.zip!outputs/stage_7/chapter5_exports/ranking/ranking_sensitivity_all_results.csv",
+    "role": "Workbook-reconciled stored values; Sensitivity Results",
+    "kind": "csv"
+  },
+  {
+    "id": "F01",
+    "file": "F01.png",
+    "sha256": "b9bffc8146f01bd8e00e472a4fdfa18fce4f9ad5904c90bc6254cbc33ac4dfed",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F01_evaluation_metric_coverage.png",
+    "role": "Available coverage uses 2,224 planned observations; matched coverage uses 139 planned questions. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F02",
+    "file": "F02.png",
+    "sha256": "3fba2f86274e033c532f79b746abeea9ac16a1f789d9ee6fa925c1b84f9a9e09",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F02_normality_assumption_diagnostics.png",
+    "role": "Failure to reject normality does not prove normality. The group-level diagnostics are supplementary. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F03",
+    "file": "F03.png",
+    "sha256": "71ab965e2de0a827cbcdb0b4e647cc9e1132e79547f08ecd7a633719c47cb7b0",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F03_exploratory_statistical_comparison.png",
+    "role": "Cells show negative log10 Holm-adjusted p, capped at 12 for display. Asterisks indicate adjusted p below 0.05. Independent-sample assumptions are not satisfied. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F04",
+    "file": "F04.png",
+    "sha256": "904205b3accc496b017c7d52b2376ef5d27fe6ee90aaa5726657e99349c91fdf",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F04_matched_omnibus_statistical_significance.png",
+    "role": "Cells show negative log10 Holm-adjusted p, capped at 12. Friedman and Cochran Q share a seven-test family; repeated-measures GG uses a separate five-test family. NA denotes an inapplicable test. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F05",
+    "file": "F05.png",
+    "sha256": "789cf0cce20589f3be6c2e9ed20c2f86c2450a566dbe2ea9b19e95eb66fda7b1",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F05_friedman_kendall_w_effect_sizes.png",
+    "role": "Kendall W represents matched rank concordance and configuration separation, not accuracy. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F06",
+    "file": "F06.png",
+    "sha256": "5180633957416a55045dacfff515d50377fd016f97022092799496c28f209cfd",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F06_repeated_measures_anova_effect_sizes.png",
+    "role": "Partial and generalized eta squared have different variance denominators. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F07",
+    "file": "F07.png",
+    "sha256": "21af7f5ae058d419183b0b014e0b02a9138a455a346c860c54faf7acded26962",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F07_post_hoc_significance_comparison.png",
+    "role": "Global Holm across 840 comparisons is the principal supplementary pairwise decision rule. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F08",
+    "file": "F08.png",
+    "sha256": "7cfec2e764d0152fc6ac1610da8b9579906e8ba5baa209b3026a771de785a2fa",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F08_c02_pairwise_statistical_outcomes.png",
+    "role": "Global Holm decisions. C02 is favoured in 12 comparisons, comparators in 13, and 80 are nonsignificant. Nonsignificance does not establish equivalence. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F09",
+    "file": "F09.png",
+    "sha256": "7e290a25b59244c5f7d1787d39e3dbae5b21c50acb5ce0b611f26058bd22ccc9",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F09_c02_rank_biserial_effect_heatmap.png",
+    "role": "Positive effects favour C02. Effect magnitude does not establish significance. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F10",
+    "file": "F10.png",
+    "sha256": "f92a30771f104d4e7a183315f1ca2e7578d88f61a9a1fad27b2c610d8e1d2099",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F10_c02_bootstrap_effect_confidence_intervals.png",
+    "role": "Displays 25 globally Holm-significant comparisons with defined pointwise 95% bootstrap intervals. The intervals use 2,000 question-block replicates and are not simultaneous confidence intervals. The complete 105-comparison table remains in T11. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F11",
+    "file": "F11.png",
+    "sha256": "b74e424cfd8674a09db1dd17b6ad59eb9009c1fc3024f9076099ec7f2b43fa76",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F11_primary_factorial_regression_significance.png",
+    "role": "Original 75-test factorial family. Main effects and interactions are distinct from configuration omnibus hypotheses. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F12",
+    "file": "F12.png",
+    "sha256": "5636d874d58b5f5e0fa1600c0eb4c12c35f1147742dfeae4d2994bcbeb224c5f",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F12_statistical_triangulation_heatmap.png",
+    "role": "Cells show negative log10 Holm-adjusted p, capped at 12. The first three methods are exploratory. Matched methods account for repeated benchmark questions. Agreement is not independent replication. Factorial term tests are excluded from this heatmap. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F13",
+    "file": "F13.png",
+    "sha256": "724450e597af52d04fb348a3caa19c5d80898647ea41838ffa6383a57e5ae357",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F13_weighted_configuration_ranking.png",
+    "role": "Composite score is relative to the adopted normalisation and weights, not an accuracy measure. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F14",
+    "file": "F14.png",
+    "sha256": "a722ae5525e569351c48f9f6d6e59f119988115b65700311efafb8afd48ec40b",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/refined_publication/20261130_194853_902507/png/F14_configuration_quality_latency_tradeoff.png",
+    "role": "Descriptive original means with potentially unequal metric coverage. C02 is highlighted as the selected research prototype. Faithfulness is one quality dimension, not overall reliability. No Pareto frontier is inferred. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "F15",
+    "file": "F15.png",
+    "sha256": "58b815a73c77b4ed6c21461e29594c99abd5a5d0bdee5dc2e9c5fbd6f77c3f49",
+    "source": "Stage8K_Recovery_20261202_205713_344.zip!outputs/stage_7s/figures/publication/20261130_171506_994432/png/F15_ranking_sensitivity_scenario_winners.png",
+    "role": "The 20 scenarios are sensitivity conditions, not independent experimental replications. Full plotted-value verification pending.",
+    "kind": "png"
+  },
+  {
+    "id": "PRIMARY90",
+    "file": "PRIMARY90.csv",
+    "sha256": "ec1042c4b5b85515cc12ef878965dd0456f480227b86b6dcb1370dc2ede56a8d",
+    "source": "Stage7S11D6H_ACCEPTANCE_20261201_225342_299826(1).zip!six_metric_primary_inference.csv",
+    "role": "primary 90 family; proposed authority, checksum matched",
+    "kind": "csv"
+  },
+  {
+    "id": "MIRAGE",
+    "file": "MIRAGE.csv",
+    "sha256": "cbac0fdd3d0c891b613db9704df95e963e38345b361f0f7957a66158aac56cea",
+    "source": "Stage7_Chapter5_Exports.zip!chapter5_exports\\mirage\\mirage_overall_summary.csv",
+    "role": "original robustness; proposed authority, checksum matched",
+    "kind": "csv"
+  },
+  {
+    "id": "readiness_report",
+    "file": "readiness_report.json",
+    "sha256": "026e25b2c3fafab9554ab98710a4bf31a8e533618d3ed5adc6e39f31961b61d9",
+    "source": "8k3d_fixed_results/readiness_report.json",
+    "role": "Inherited academic review record",
+    "kind": "json"
+  },
+  {
+    "id": "thesis_locator_register",
+    "file": "thesis_locator_register.csv",
+    "sha256": "f3836cdad8386d20d43a9fc83f98ce4a3d056507a8813d76b6ba789e6f62c3eb",
+    "source": "8k3d_fixed_results/thesis_locator_register.csv",
+    "role": "Inherited academic review record",
+    "kind": "csv"
+  },
+  {
+    "id": "dashboard_evidence_authority_register",
+    "file": "dashboard_evidence_authority_register.csv",
+    "sha256": "9579752a588d6b7fe71a644bc9bb5e312a35989a9f18d1837184d6c2b883ea87",
+    "source": "8k3d_fixed_results/dashboard_evidence_authority_register.csv",
+    "role": "Inherited academic review record",
+    "kind": "csv"
+  },
+  {
+    "id": "semantic_reconciliation_register",
+    "file": "semantic_reconciliation_register.csv",
+    "sha256": "ef7b98611e7fba338b1dfb6da487fb7b41db199d9e2ea58d451bdf380144e3fe",
+    "source": "8k3d_fixed_results/semantic_reconciliation_register.csv",
+    "role": "Inherited academic review record",
+    "kind": "csv"
+  },
+  {
+    "id": "figure_review_register",
+    "file": "figure_review_register.csv",
+    "sha256": "66858e9747d698f449dc9157efb4a2cb7607cbc55f3aa03d5392c32330b794c9",
+    "source": "8k3d_fixed_results/figure_review_register.csv",
+    "role": "Inherited academic review record",
+    "kind": "csv"
+  },
+  {
+    "id": "acceptance_checklist",
+    "file": "acceptance_checklist.csv",
+    "sha256": "4ef31dbd4c79c9ad9091eb0c8686633a94762b68e382961f82d2e57dee0591a6",
+    "source": "8k3d_fixed_results/acceptance_checklist.csv",
+    "role": "Inherited academic review record",
+    "kind": "csv"
+  },
+  {
+    "id": "live_protection_report",
+    "file": "live_protection_report.json",
+    "sha256": "64fccea534e0365123cb2279346219c27f5ce265856bfb6261c10c2b98ee7a4f",
+    "source": "Stage8K_3D_Live_Verified_20261202_211046_651.zip!live_protection_report.json",
+    "role": "Inherited live protection evidence; not rerun",
+    "kind": "json"
+  },
+  {
+    "id": "live_protection_register",
+    "file": "live_protection_register.csv",
+    "sha256": "a63f1b05bc89b08e910cd1a3f038b8477a961fb1a845e826a293903a5a97f139",
+    "source": "Stage8K_3D_Live_Verified_20261202_211046_651.zip!live_protection_register.csv",
+    "role": "Inherited live protection evidence; not rerun",
+    "kind": "csv"
+  }
+]

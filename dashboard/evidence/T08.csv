@@ -1,0 +1,8 @@
+﻿metric_label,matched_questions,planned_comparisons,nominal_rejections,metric_holm_rejections,global_holm_rejections,degenerate_comparisons
+Faithfulness,72,120,48,0,0,0
+Answer relevance,137,120,69,27,21,0
+Context precision,138,120,29,6,4,0
+Context recall,122,120,71,51,40,0
+Response time,138,120,108,104,99,0
+Strict hallucination proxy,72,120,37,1,0,0
+Permissive hallucination proxy,72,120,28,0,0,0

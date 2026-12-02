@@ -1,0 +1,11 @@
+﻿{
+    "stage":  "8K.3D",
+    "verification":  "LIVE_WINDOWS_FILESYSTEM",
+    "total_assets":  922,
+    "passed":  922,
+    "missing":  0,
+    "hash_mismatch":  0,
+    "original_files_modified":  false,
+    "statistical_recalculation":  false,
+    "status":  "LIVE_PROTECTION_PASS"
+}

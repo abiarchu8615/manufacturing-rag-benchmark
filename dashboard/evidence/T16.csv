@@ -1,0 +1,4 @@
+﻿configuration_id,role,original_rank,composite_score,justification,limitation,production_approved
+C02,Primary research prototype,1,0.9047550691133166,Highest original weighted score; first in 18 of 20 alternatives; first in all 12 weight perturbations.,High generation latency and incomplete faithfulness coverage.,False
+C09,Alternative reliability candidate,2,0.7989125630475207,Second original rank; winner under fully common complete questions and optimistic missing-data assumptions.,Lower faithfulness evaluation coverage.,False
+C12,Proposed latency comparator,11,0.5218961822678584,Fastest original mean generation time.,Lower original composite ranking; not a replacement for C02.,False

@@ -1,0 +1,3 @@
+﻿metric_label,complete_questions,informative_questions,degrees_of_freedom,chi_square,p_value,holm_adjusted_p,holm_reject
+Strict hallucination proxy,72,66,15,51.15359369872005,7.789883517716209e-06,3.1159534070864835e-05,True
+Permissive hallucination proxy,72,68,15,41.82636655948553,0.000239001787465,0.0004780035749301,True

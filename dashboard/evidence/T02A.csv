@@ -1,0 +1,6 @@
+﻿metric,configuration_groups,normality_rejected,normality_not_rejected,constant_or_undefined
+faithfulness_custom_v2,16,16,0,0
+answer_relevancy,16,16,0,0
+context_precision,16,16,0,0
+context_recall,16,16,0,0
+response_time_valid_seconds,16,14,2,0

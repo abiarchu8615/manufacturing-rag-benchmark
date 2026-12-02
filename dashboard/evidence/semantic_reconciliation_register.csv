@@ -1,0 +1,6 @@
+comparison,cells,mismatches,status
+T14 vs original ranking,224,0,PASS
+T15 vs original scenario winners,40,0,PASS
+T01 vs original valid counts (planned 2224 vs successful 2223 denominators),6,0,PASS
+T12A vs original 75 family summary,45,0,PASS
+T12B vs original factorial effects (not adjusted p),22,0,PASS

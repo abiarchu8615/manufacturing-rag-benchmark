@@ -1,0 +1,50 @@
+{
+  "gate": "REVIEW_REQUIRED",
+  "live_protection_reused": 922,
+  "figures_reviewed": 15,
+  "full_plotted_value_verification": false,
+  "semantic_comparisons": [
+    {
+      "comparison": "T14 vs original ranking",
+      "cells": 224,
+      "mismatches": 0,
+      "status": "PASS"
+    },
+    {
+      "comparison": "T15 vs original scenario winners",
+      "cells": 40,
+      "mismatches": 0,
+      "status": "PASS"
+    },
+    {
+      "comparison": "T01 vs original valid counts (planned 2224 vs successful 2223 denominators)",
+      "cells": 6,
+      "mismatches": 0,
+      "status": "PASS"
+    },
+    {
+      "comparison": "T12A vs original 75 family summary",
+      "cells": 45,
+      "mismatches": 0,
+      "status": "PASS"
+    },
+    {
+      "comparison": "T12B vs original factorial effects (not adjusted p)",
+      "cells": 22,
+      "mismatches": 0,
+      "status": "PASS"
+    }
+  ],
+  "thesis_locators": 10,
+  "authority_entries": 19,
+  "statistical_recalculation": false,
+  "supervisor_approved": false,
+  "production_approved": false,
+  "limitations": [
+    "Contact-sheet visual review is not pixel-level numerical verification",
+    "Semantic comparisons cover selected tables only",
+    "Authority mapping not approved; corpus and prototype evidence incomplete",
+    "Chapter 1.5 methodology needs alignment",
+    "Visual observations are human-authored and replayed, not automatically inferred by script"
+  ]
+}

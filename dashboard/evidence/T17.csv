@@ -1,0 +1,13 @@
+﻿limitation_id,category,description
+L01,Composite score interpretation,"Relative weighted score, not accuracy or probability of reliability."
+L02,Weight dependency,Selection is conditional on the original metric weights and evaluated alternatives.
+L03,Grounding metric overlap,"Faithfulness and hallucination proxies are related, not independent outcomes."
+L04,Missing evaluation scores,Incomplete faithfulness coverage may affect configuration comparisons.
+L05,Common-question sensitivity,C09 wins under fully common complete questions and optimistic missing data.
+L06,Statistical superiority,C02 is not statistically superior across every metric and comparator.
+L07,Computational latency,C02 has the slowest original mean generation response time.
+L08,Question dependence,Questions from shared source documents may exhibit additional dependence.
+L09,External validity,Independent manufacturing validation remains necessary.
+L10,Metric source definitions,Formal source-definition acceptance remains pending.
+L11,Industrial acceptance,Production latency and safety acceptance criteria remain undefined.
+L12,Historical provenance,Current checksums do not independently prove historical file identity.

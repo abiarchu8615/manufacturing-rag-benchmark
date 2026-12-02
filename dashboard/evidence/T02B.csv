@@ -1,0 +1,11 @@
+﻿metric,test,statistic,p_value,equal_variance_rejected,independence_satisfied,diagnostic_only
+faithfulness_custom_v2,Levene,4.776182412661347,3.4330727706309074e-09,True,False,True
+faithfulness_custom_v2,Brown_Forsythe,3.5573072331308246,4.094297447133695e-06,True,False,True
+answer_relevancy,Levene,3.2774055667147355,1.9133197527771552e-05,True,False,True
+answer_relevancy,Brown_Forsythe,2.3145429074437387,0.0028494995777011,True,False,True
+context_precision,Levene,0.7647808137661734,0.7182046459514666,False,False,True
+context_precision,Brown_Forsythe,0.7830062353359332,0.6979636983095007,False,False,True
+context_recall,Levene,19.55576527439925,5.203024252268475e-50,True,False,True
+context_recall,Brown_Forsythe,11.003940034550618,2.972468303140802e-26,True,False,True
+response_time_valid_seconds,Levene,39.265882523690784,5.7869619786520194e-102,True,False,True
+response_time_valid_seconds,Brown_Forsythe,35.182783611802314,1.3512545013585926e-91,True,False,True

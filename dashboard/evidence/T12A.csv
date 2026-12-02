@@ -1,0 +1,6 @@
+﻿metric_label,effects_tested,main_effects_tested,interactions_tested,holm_significant_main_effects,holm_significant_interactions,significant_raw,significant_fdr,significant_holm,robust_effects
+Faithfulness,15,5,10,1,0,3,3,1,0
+Answer relevance,15,5,10,3,0,8,6,3,3
+Context precision,15,5,10,0,0,4,2,0,1
+Context recall,15,5,10,1,0,3,2,1,2
+Response time,15,5,10,3,5,10,9,8,7

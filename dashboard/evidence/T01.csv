@@ -1,0 +1,8 @@
+﻿metric,expected_observations,valid_scores,missing_from_expected_grid,coverage_pct,complete_matched_questions,incomplete_questions
+faithfulness_custom_v2,2224,2065,159,92.85071942446042,72,67
+answer_relevancy,2224,2222,2,99.91007194244604,137,2
+context_precision,2224,2223,1,99.955035971223,138,1
+context_recall,2224,2199,25,98.87589928057554,122,17
+response_time_seconds,2224,2223,1,99.955035971223,138,1
+hallucination_strict,2224,2065,159,92.85071942446042,72,67
+hallucination_permissive,2224,2065,159,92.85071942446042,72,67

@@ -1,0 +1,11 @@
+{
+  "stage": "10C.8",
+  "deprecated_arguments_replaced": 3,
+  "original_app_sha256": "fdf22eb95895445bd7a6da5304ff3b3bdf8698cac8985f9a50486ba9540c3a9d",
+  "deployment_app_sha256": "8b8ff59f2b8c9778a67b1fc476e52c38192645a24b29b71732eb90a525c88c23",
+  "original_files_verified": 68,
+  "original_files_modified": false,
+  "evidence_modified": false,
+  "statistical_recalculation": false,
+  "status": "DEPLOYMENT_PATCH_COMPLETE"
+}
